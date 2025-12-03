@@ -1,0 +1,185 @@
+:root {
+  --bg-color: #f4f4f9;
+  --card-bg: #ffffff;
+  --primary: #4a90e2;
+  --secondary: #e74c3c;
+  --accent: #2ecc71;
+  --text: #333;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.centered {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+/* Cards */
+.auth-card {
+  background: var(--card-bg);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+.card {
+  background: var(--card-bg);
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  margin-bottom: 20px;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.full-width {
+  grid-column: span 2;
+}
+
+/* Forms */
+.form-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+.row input {
+  width: 100%;
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 15px;
+  font-weight: bold;
+  transition: opacity 0.2s;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: white;
+}
+.btn-secondary {
+  background-color: var(--secondary);
+  color: white;
+}
+.btn-accent {
+  background-color: var(--accent);
+  color: white;
+}
+.large-btn {
+  width: 100%;
+  font-size: 1.1em;
+  padding: 15px;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.tabs button {
+  flex: 1;
+  background: none;
+  color: #666;
+  border-radius: 0;
+}
+
+.tabs button.active {
+  color: var(--primary);
+  border-bottom: 2px solid var(--primary);
+}
+
+/* Alerts */
+.alert {
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  font-size: 0.9em;
+}
+.alert.error {
+  background: #fee;
+  color: #c00;
+}
+.alert.success {
+  background: #efe;
+  color: #090;
+}
+
+/* Validation Display */
+.json-viewer {
+  display: flex;
+  gap: 20px;
+  font-size: 0.85em;
+}
+
+.json-viewer .col {
+  flex: 1;
+  background: #282c34;
+  color: #abb2bf;
+  padding: 15px;
+  border-radius: 6px;
+  overflow: auto;
+  max-height: 400px;
+  text-align: left;
+}
+
+h1,
+h2,
+h3 {
+  margin-top: 0;
+}
+pre {
+  margin: 0;
+  white-space: pre-wrap;
+}
